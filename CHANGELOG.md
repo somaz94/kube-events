@@ -2,6 +2,45 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v0.3.6](https://github.com/somaz94/kube-events/compare/v0.3.5...v0.3.6) (2026-12-10)
+
+### Bug Fixes
+
+- refuse to run the demo against a non-local cluster ([991b0ca](https://github.com/somaz94/kube-events/commit/991b0cab33e19e342cf169b02cf92841d5d38ab0))
+
+### Code Refactoring
+
+- pass runWatch its output file and use signal.NotifyContext ([61c1570](https://github.com/somaz94/kube-events/commit/61c1570208303d8846d29722de0fd93f5ca7fd71))
+
+### Documentation
+
+- add krew index step to the krew install command ([8547371](https://github.com/somaz94/kube-events/commit/8547371cca293890a6f6f807f48a3f13a1d994e2))
+- add related projects section to README ([e9025fd](https://github.com/somaz94/kube-events/commit/e9025fd5759104a00cfe6e964d95270f9b08482b))
+- add a demo GIF of events grouped by pod with warnings first ([1fc6b6f](https://github.com/somaz94/kube-events/commit/1fc6b6fab1c8be6dcd07df0c0b8e7a57701e8cbc))
+
+### Tests
+
+- drop duplicated tests and make watch and grouping tests assert ([cee8f92](https://github.com/somaz94/kube-events/commit/cee8f921192590a98f5a2533cc9615f97b59394c))
+- cover runWatch end to end against a fake API server ([c53cc69](https://github.com/somaz94/kube-events/commit/c53cc69fbf2f3515d76b4e006f7da50f9784f1b8))
+
+### Continuous Integration
+
+- create the e2e kind cluster with a pinned helm/kind-action ([463c46a](https://github.com/somaz94/kube-events/commit/463c46a33ba5c688d1597ac0345fd66c1de4f4b2))
+
+### Chores
+
+- **deps:** bump the go-minor group with 3 updates (#18) ([#18](https://github.com/somaz94/kube-events/pull/18)) ([1bcda3d](https://github.com/somaz94/kube-events/commit/1bcda3d3a514ae21f8698dacd8bdfe0cd7c98e81))
+- **deps:** bump helm/kind-action (#17) ([#17](https://github.com/somaz94/kube-events/pull/17)) ([4f63940](https://github.com/somaz94/kube-events/commit/4f6394048481ec21390c3b9a22df5e0b8753234a))
+- **deps:** bump the go-minor group with 3 updates (#16) ([#16](https://github.com/somaz94/kube-events/pull/16)) ([408648f](https://github.com/somaz94/kube-events/commit/408648f20f8c9060b9111ea07b612fd02128b60f))
+- **deps:** bump helm/kind-action (#15) ([#15](https://github.com/somaz94/kube-events/pull/15)) ([dd7436a](https://github.com/somaz94/kube-events/commit/dd7436af27d5b4dc4b86693e311adca7697bc125))
+- base create-pr.sh on origin/main ([7f18b16](https://github.com/somaz94/kube-events/commit/7f18b1669ae98dc02f58fbedef305e964960e0cf))
+
+### Contributors
+
+- somaz
+
+<br/>
+
 ## [v0.3.5](https://github.com/somaz94/kube-events/compare/v0.3.4...v0.3.5) (2026-10-06)
 
 ### Bug Fixes
